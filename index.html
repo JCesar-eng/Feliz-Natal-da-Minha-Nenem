@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Feliz Natal, meu bem ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="travado">
+  <canvas id="neve"></canvas>
+  <div class="luzes" aria-hidden="true"></div>
+
+  <!-- TELA INICIAL -->
+  <header id="abertura">
+    <div class="arvore"></div>
+    <h1>Feliz Natal, meu bem! ❤️</h1>
+    <p>Preparei essa surpresa para a pessoa que tornou meu ano mágico!</p>
+    <button id="abrir" class="botao pulsa">Abrir seu presente</button>
+  </header>
+
+  <main id="conteudo" hidden>
+    <section>
+      <h2>Uma cartinha para uma pitica manhosa!</h2>
+      <div class="carta"><p id="carta"></p></div>
+    </section>
+
+    <section>
+      <h2>Nossa galeria</h2>
+      <div id="galeria" class="galeria"></div>
+    </section>
+
+    <section>
+      <h2>Toque no presente</h2>
+      <button id="presente" class="presente" aria-label="Abrir a caixa de presente">
+        <span class="tampa"></span><span class="caixa"></span>
+      </button>
+      <p id="msgPresente" class="revelar" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>Só entre nós</h2>
+      <button id="beijo" class="botao">Clique para receber um beijo</button>
+      <button id="surpresa" class="botao verde">Mais uma surpresa</button>
+      <p id="msgInterativa" class="revelar" aria-live="polite"></p>
+    </section>
+
+    <section class="final">
+      <div class="arvore"></div>
+      <p class="frase">Feliz Natal, minha princesa! Que esse seja o primeiro de vários natais que teremos juntos, saiba que desde que você chegou na minha vida, tudo tem tomado mais cor! Agradeço todos os dias por ter uma mulher incrível ao meu lado. Obrigado pela sua vida, meu anjo! Amo você infinitamente! ❤️</p>
+      <button id="reiniciar" class="botao">Viver tudo de novo</button>
+    </section>
+  </main>
+
+  <!-- Coloque a música em assets/musica.mp3 -->
+  <audio id="musica" src="assets/musica.mp3" loop preload="auto"></audio>
+  <div id="player" hidden>
+    <button id="tocar" aria-label="Tocar ou pausar música">⏸</button>
+    <input id="volume" type="range" min="0" max="1" step="0.05" value="0.4" aria-label="Volume">
+  </div>
+
+  <dialog id="zoom"><img alt=""><p></p><button class="botao">Fechar</button></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
